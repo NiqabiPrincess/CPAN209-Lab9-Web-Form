@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Lab 9 Form</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <h1>State Census Bureau 2025 Household Survey</h1>
+        <form id="censusForm">
+            <div class="formGroup">
+                <h3>Head of Household Information</h3>
+
+                <label for="fullName">Full Name: </label>
+                <input type="text" id="fullName" name="fullName" required />
+
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required />
+
+                <label for="phone">Phone Number: </label>
+                <input type="text" id="phone" name="phone" required />
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="formGroup">
+                <h3>Current Household Address</h3>
+
+                <label for="street">Street Address</label>
+                <input type="text" id="street" name="street" required />
+
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" required />
+
+                <label for="province">Province</label>
+                <select id="province" name="province" required>
+                    <option value="ON">ON</option>
+                    <option value="QC">QC</option>
+                    <option value="NL">NL</option>
+                    <option value="PE">PE</option>
+                    <option value="NB">NB</option>
+                    <option value="NS">NS</option>
+                    <option value="MB">MB</option>
+                    <option value="SK">SK</option>
+                    <option value="AB">AB</option>
+                    <option value="BC">BC</option>
+                    <option value="YT">YT</option>
+                    <option value="NT">AB</option>
+                    <option value="NU">NU</option>
+                </select>
+
+                <label for="postalCode">Postal Code</label>
+                <input type="text" id="postalCode" name="postalCode" required />
+            </div>
+
+            <div class="formGroup">
+                <h3>Household Members Information</h3>
+
+                <label for="householdSize"
+                    >Number of People in this Household (including yourself)
+                </label>
+                <p>*Note: Include all persons who sleep here most nights</p>
+                <input
+                    type="number"
+                    id="householdSize"
+                    name="householdSize"
+                    min="1"
+                    max="20"
+                    required
+                />
+                <br />
+                <label>Household Members' Information</label>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Full Name</th>
+                            <th>Relationship to You</th>
+                            <th>Date of Birth</th>
+                            <th>Occupation (only for those 18 and older)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><input type="text" name="m1_name" /></td>
+                            <td>
+                                <input
+                                    type="text"
+                                    name="m1_relation"
+                                    value="Self"
+                                />
+                            </td>
+                            <td><input type="date" name="m1_dob" /></td>
+                            <td><input type="text" name="m1_job" /></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><input type="text" name="m2_name" /></td>
+                            <td><input type="text" name="m2_relation" /></td>
+                            <td><input type="date" name="m2_dob" /></td>
+                            <td><input type="text" name="m2_job" /></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><input type="text" name="m3_name" /></td>
+                            <td><input type="text" name="m3_relation" /></td>
+                            <td><input type="date" name="m3_dob" /></td>
+                            <td><input type="text" name="m3_job" /></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><input type="text" name="m4_name" /></td>
+                            <td><input type="text" name="m4_relation" /></td>
+                            <td><input type="date" name="m4_dob" /></td>
+                            <td><input type="text" name="m4_job" /></td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td><input type="text" name="m5_name" /></td>
+                            <td><input type="text" name="m5_relation" /></td>
+                            <td><input type="date" name="m5_dob" /></td>
+                            <td><input type="text" name="m5_job" /></td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td><input type="text" name="m6_name" /></td>
+                            <td><input type="text" name="m6_relation" /></td>
+                            <td><input type="date" name="m6_dob" /></td>
+                            <td><input type="text" name="m6_job" /></td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td><input type="text" name="m7_name" /></td>
+                            <td><input type="text" name="m7_relation" /></td>
+                            <td><input type="date" name="m7_dob" /></td>
+                            <td><input type="text" name="m7_job" /></td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td><input type="text" name="m8_name" /></td>
+                            <td><input type="text" name="m8_relation" /></td>
+                            <td><input type="date" name="m8_dob" /></td>
+                            <td><input type="text" name="m8_job" /></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <br /><br />
+            <button type="submit">Submit Census Information</button>
+        </form>
+    </body>
+</html>
